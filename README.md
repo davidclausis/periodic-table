@@ -1130,3 +1130,18 @@ Before opening a PR, please open an issue with:
 
 ### Tested
 Last DR drill: 2026-01-10 — 4 min 22 sec to recover.
+
+
+## Support This Project 💜
+
+If periodic-table helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/davidclausis) |
+| Open Collective | [💚 Donate](https://opencollective.com/periodic-table) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/davidclausis) |
+| Patreon | [🎨 Become a patron](https://patreon.com/davidclausis) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
